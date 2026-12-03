@@ -45,8 +45,8 @@ def G(b,s):
      c=bytearray(w);c[i]=0;c[t]=q+1 if not k and l<=t<h else q;o.append(((i,t),bytes(c),0))
  return o
 def E(b,s):
- t=0
- for i,p in enumerate(b):t+=VT[p][i]
+ t=0;v=VT
+ for i,p in enumerate(b):t+=v[p][i]
  return s*t
 class A(Exception):pass
 Ct=[0];T={};H={}
