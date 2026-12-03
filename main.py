@@ -84,15 +84,15 @@ def V(b,s,d,a,z,y,n):
 def W(p,L):
  b,s,n=Q(p);g=G(b,s)
  if len(g)==1:return "".join(Sq[i] for i in g[0][0])
- M=g[0][0]
+ M=g[0][0];h=H.get
  try:
   for d in range(1,21):
-   Ct[0]=0;a=-10**9;u=None;B=-10**9
-   for pth,nb,c in sorted(g,key=lambda x:-H.get((x[0][0],x[0][1]),0)):
+   Ct[0]=0;a=-10**9;mv=None;B=-10**9
+   for pth,nb,c in sorted(g,key=lambda x:-h((x[0][0],x[0][1]),0)):
     v=-V(nb,-s,d-1,-10**9,-a,1,0 if c else n+1)
-    if v>B:B=v;u=pth
+    if v>B:B=v;mv=pth
     if B>a:a=B
-   M=u
+   M=mv
  except A:pass
  v="".join(Sq[i] for i in M)
  return v if v in L else L[0]
